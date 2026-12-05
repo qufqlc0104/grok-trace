@@ -156,6 +156,14 @@ npm test
 
 See [CHANGELOG.md](./CHANGELOG.md) for pre-release update history (`v0.1.0-pre.1` – `v0.1.0-pre.5`).
 
+## Builder's Note & What's Next
+
+`grok-trace` is my first step in building practical developer tools around the Grok / `grok-build` ecosystem. Next, I plan to build free, accessible study tools for students preparing for Korea's CSAT (Suneung).
+
+This journey started less than a month ago, and I know getting to "Mission Complete" will take real trial and error—but I'm in it for the long haul (at least until I enlist for military service in mid-2028, haha). Feedback, issues, and PRs are always welcome.
+
+— *Jaehyeog Jin*
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md).
