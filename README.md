@@ -40,7 +40,7 @@ node dist/cli.js list
 node dist/cli.js serve
 ```
 
-Then open **http://127.0.0.1:4318**.
+Then open `http://127.0.0.1:4318` locally once the server starts.
 
 ---
 
