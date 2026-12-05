@@ -1,0 +1,60 @@
+{
+  "name": "grok-trace",
+  "version": "0.1.0-pre.5",
+  "description": "Session replay, ACP stream inspector, deterministic diagnostics, and live web dashboard for xAI Grok Build (xai-org/grok-build).",
+  "author": "qufqlc0104 <qufqlc0104@gmail.com>",
+  "homepage": "https://github.com/qufqlc0104/grok-trace#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qufqlc0104/grok-trace.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qufqlc0104/grok-trace/issues"
+  },
+  "type": "module",
+  "license": "Apache-2.0",
+  "keywords": [
+    "grok",
+    "grok-build",
+    "xai",
+    "acp",
+    "agent-client-protocol",
+    "ai-agent",
+    "observability",
+    "session-replay",
+    "cli",
+    "developer-tools"
+  ],
+  "bin": {
+    "grok-trace": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "node -e \"const fs=require('node:fs');fs.rmSync('dist',{recursive:true,force:true});fs.rmSync('dist-test',{recursive:true,force:true})\"",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "demo": "npm run build && node dist/cli.js serve --demo",
+    "start": "node dist/cli.js serve"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.2"
+  }
+}
