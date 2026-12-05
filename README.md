@@ -162,7 +162,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for pre-release update history (`v0.1.0-pre.1
 
 This journey started less than a month ago, and I know getting to "Mission Complete" will take real trial and error—but I'm in it for the long haul (at least until I enlist for military service in mid-2028, haha). Feedback, issues, and PRs are always welcome.
 
-— *Jaehyeog Jin*
+— *qufqlc*
 
 ## Contributing
 
